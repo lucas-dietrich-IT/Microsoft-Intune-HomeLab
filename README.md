@@ -17,14 +17,29 @@ Mon environnement
 ---
 ## Sommaire
 
-| N° | Module | Statut |
-|---|---|---|
-| 01 | [Présentation de NexaTech](#module-01) | ✅ |
-| 02 | [Environnement technique](#module-02) | ✅ |
-| 03 | [Gestion des identités](#module-03) | ✅ |
-| 04 | [Enrôlement Intune et résolution MDM](#module-04) | ✅ |
-| 05 | [Audit des privilèges](#module-05) | ✅ |
-| 06 | [Sécurisation du compte administrateur](#module-06) | ✅ |
-| 07 | [Déploiement d'une stratégie de sécurité](#module-07) | ✅ |
-| 08 | [Synchronisation et validation](#module-08) | ✅ |
-| 09 | [Test en conditions réelles](#module-09) | ✅ |
+### Partie 1 — Préparation et mise en service (Onboarding)
+
+| **N°** | **Mission** | **Statut** |
+|:---:|---|:---:|
+| 01 | [Création d'un utilisateur et gestion des groupes Entra ID](#module-01) | 🟢 Terminé |
+| 02 | [Enrôlement d'un poste Windows 11 et résolution d'un incident MDM](#module-02) | 🟢 Terminé |
+| 03 | [Gestion des permissions utilisateur et des droits administrateur locaux](#module-03) | 🟢 Terminé |
+| 04 | [Déploiement, attribution et dépannage des applications avec Intune](#module-04) | ⚪ À réaliser |
+
+### Partie 2 — Support utilisateur et résolution des incidents (Help Desk N1/N2)
+
+| **N°** | **Mission** | **Statut** |
+|:---:|---|:---:|
+| 05 | [Réinitialisation de mot de passe, déblocage de compte et dépannage MFA](#module-05) | ⚪ À réaliser |
+| 06 | [Diagnostic et résolution des problèmes réseau (IP, DNS, DHCP)](#module-06) | ⚪ À réaliser |
+| 07 | [Dépannage d'Outlook et de Microsoft 365](#module-07) | ⚪ À réaliser |
+| 08 | [Gestion des dossiers partagés et des permissions NTFS](#module-08) | ⚪ À réaliser |
+| 09 | [Configuration et dépannage d'une imprimante](#module-09) | ⚪ À réaliser |
+| 10 | [Diagnostic des problèmes de performances Windows](#module-10) | ⚪ À réaliser |
+| 11 | [Configuration et dépannage d'une connexion VPN](#module-11) | ⚪ À réaliser |
+
+### Partie 3 — Gestion du départ d'un employé (Offboarding)
+
+| **N°** | **Mission** | **Statut** |
+|:---:|---|:---:|
+| 12 | [Désactivation du compte utilisateur, révocation des accès et retrait du poste](#module-12) | ⚪ À réaliser |
