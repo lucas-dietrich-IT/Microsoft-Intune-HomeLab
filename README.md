@@ -18,15 +18,6 @@
 
 Ce home lab me sert à mettre en pratique, de A à Z, le quotidien d'un technicien :
 
-<table>
-<tr>
-<td align="center" width="25%">🖥️<br><b>Gestion des postes</b><br><sub>centralisée avec Intune</sub></td>
-<td align="center" width="25%">🪪<br><b>Identités</b><br><sub>comptes et groupes Entra ID</sub></td>
-<td align="center" width="25%">🛠️<br><b>Support</b><br><sub>diagnostic et résolution N1/N2</sub></td>
-<td align="center" width="25%">🔐<br><b>Sécurisation</b><br><sub>des accès et des droits</sub></td>
-</tr>
-</table>
-
 ### Mon environnement
 
 | Composant | Technologie |
