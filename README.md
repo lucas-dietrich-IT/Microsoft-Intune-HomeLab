@@ -82,9 +82,10 @@ Ce home lab me sert à mettre en pratique, de A à Z, le quotidien d'un technici
 
 <img src="assets/ticket-01.svg" alt="Ticket REQ-0001 — Résolu" width="100%">
 
-> [!NOTE]
-> **Contexte** — NexaTech accueille un nouvel employé, **Thomas Martin**, au sein du service commercial.
-> En tant que technicien Help Desk, je suis chargé de créer son compte professionnel et de l'intégrer au groupe correspondant à son service.
+### Contexte
+
+NexaTech accueille un nouvel employé, **Thomas Martin**, au sein du service commercial.
+En tant que technicien Help Desk, je suis chargé de créer son compte professionnel et de l'intégrer au groupe correspondant à son service.
 
 ### Objectifs
 
@@ -94,17 +95,21 @@ Ce home lab me sert à mettre en pratique, de A à Z, le quotidien d'un technici
 - [x] Créer un groupe de sécurité
 - [x] Ajouter l'utilisateur au groupe de son service
 
-### 🎬 Démonstration vidéo
+### Démonstration vidéo
 
 https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 
 ### Résultat
 
-> [!TIP]
-> - Compte utilisateur **Thomas Martin** créé avec succès
-> - Mot de passe temporaire généré (changement imposé à la première connexion)
-> - Groupe de sécurité **`SG-Commercial`** créé
-> - Thomas Martin ajouté au groupe de son service
+| Contrôle | Vérification | Statut |
+|---|---|:---:|
+| Compte utilisateur | Thomas Martin apparaît dans Entra ID | ✅ Validé |
+| Mot de passe temporaire | Changement imposé à la première connexion | ✅ Validé |
+| Informations professionnelles | Service renseigné : Commercial | ✅ Validé |
+| Groupe de sécurité | `SG-Commercial` créé | ✅ Validé |
+| Appartenance au groupe | Thomas Martin est membre de `SG-Commercial` | ✅ Validé |
+
+**Bilan :** le compte de Thomas Martin est opérationnel et prêt pour l'enrôlement de son poste ([mission 02](#module-02)).
 
 **Compétences mobilisées :** `Entra ID` `Gestion des identités` `Groupes de sécurité` `Onboarding`
 
@@ -119,21 +124,26 @@ https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 
 <img src="assets/ticket-02.svg" alt="Ticket INC-0002" width="100%">
 
-> [!NOTE]
-> **Contexte** — ...
+### Contexte
+
+...
 
 ### Objectifs
 - [x] ...
 
-### 🎬 Démonstration vidéo
+### Démonstration vidéo
 (lien vidéo seul sur sa ligne)
 
 ### 🔍 Diagnostic
 (pour les incidents : symptôme → cause → solution)
 
 ### Résultat
-> [!TIP]
-> - ...
+
+| Contrôle | Vérification | Statut |
+|---|---|:---:|
+| ... | ... | ✅ Validé |
+
+**Bilan :** ...
 
 **Compétences mobilisées :** `...`
 
