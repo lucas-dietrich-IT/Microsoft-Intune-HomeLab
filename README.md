@@ -79,7 +79,7 @@
 - [x] Créer un groupe de sécurité
 - [x] Ajouter l'utilisateur au groupe de son service
 
-### 🎬 Démonstration vidéo
+### Démonstration vidéo
 
 https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 
@@ -110,10 +110,10 @@ https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 ### Objectifs
 - [x] ...
 
-### 🎬 Démonstration vidéo
+### Démonstration vidéo
 (lien vidéo seul sur sa ligne)
 
-### 🔍 Diagnostic
+### Diagnostic
 (pour les incidents : symptôme → cause → solution)
 
 ### Résultat
