@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/nexatech-banner.svg" alt="NexaTech — Home Lab Microsoft Intune & Entra ID" width="100%">
+<img src="nexatech-banner.svg" alt="NexaTech — Home Lab Microsoft Intune & Entra ID" width="100%">
 
 <br>
 
