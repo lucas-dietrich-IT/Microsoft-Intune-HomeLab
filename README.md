@@ -32,21 +32,21 @@ Ce home lab me sert à mettre en pratique, de A à Z, le quotidien d'un technici
 </tr>
 </table>
 
-### 🧪 Mon environnement
+### Mon environnement
 
 | Composant | Technologie |
 |---|---|
-| 💻 **Machine hôte** | MacBook Pro M2 |
-| 📦 **Virtualisation** | Parallels Desktop |
-| 🪟 **Système d'exploitation** | Windows 11 Pro ARM64 |
-| 📱 **Gestion des appareils** | Microsoft Intune |
-| 🪪 **Gestion des identités** | Microsoft Entra ID |
+| **Machine hôte** | MacBook Pro M2 |
+| **Virtualisation** | Parallels Desktop |
+| **Système d'exploitation** | Windows 11 Pro ARM64 |
+| **Gestion des appareils** | Microsoft Intune |
+| **Gestion des identités** | Microsoft Entra ID |
 
-### 🔄 Le cycle de vie d'un employé chez NexaTech
+### Le cycle de vie d'un employé chez NexaTech
 
 ```mermaid
 flowchart LR
-    A(["🧑‍💼 Arrivée<br/>Onboarding"]) --> B(["🛠️ Vie du poste<br/>Help Desk N1/N2"]) --> C(["🚪 Départ<br/>Offboarding"])
+    A(["Arrivée<br/>Onboarding"]) --> B(["Vie du poste<br/>Help Desk N1/N2"]) --> C(["Départ<br/>Offboarding"])
     classDef phase fill:#0B2545,stroke:#4CC2FF,color:#ffffff,stroke-width:2px;
     class A,B,C phase;
 ```
@@ -92,7 +92,7 @@ flowchart LR
 
 ## `01` · Création d'un utilisateur et gestion des groupes Entra ID
 
-| 🎫 Ticket | 📂 Catégorie | ⚡ Priorité | 📍 Statut |
+| Ticket | Catégorie | Priorité | Statut |
 |:---:|:---:|:---:|:---:|
 | `REQ-0001` | Gestion des identités | Normale | ✅ Résolu |
 
@@ -100,7 +100,7 @@ flowchart LR
 > **Contexte** — NexaTech accueille un nouvel employé, **Thomas Martin**, au sein du service commercial.
 > En tant que technicien Help Desk, je suis chargé de créer son compte professionnel et de l'intégrer au groupe correspondant à son service.
 
-### 🎯 Objectifs
+### Objectifs
 
 - [x] Créer un compte utilisateur dans Microsoft Entra ID
 - [x] Générer un mot de passe temporaire
@@ -112,7 +112,7 @@ flowchart LR
 
 https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 
-### ✅ Résultat
+### Résultat
 
 > [!TIP]
 > - Compte utilisateur **Thomas Martin** créé avec succès
@@ -133,14 +133,14 @@ https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 
 ## `02` · Titre de la mission
 
-| 🎫 Ticket | 📂 Catégorie | ⚡ Priorité | 📍 Statut |
+| Ticket | Catégorie | Priorité | Statut |
 |:---:|:---:|:---:|:---:|
 | `INC-0002` | Catégorie | Haute | ✅ Résolu |
 
 > [!NOTE]
 > **Contexte** — ...
 
-### 🎯 Objectifs
+### Objectifs
 - [x] ...
 
 ### 🎬 Démonstration vidéo
@@ -149,7 +149,7 @@ https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 ### 🔍 Diagnostic
 (pour les incidents : symptôme → cause → solution)
 
-### ✅ Résultat
+### Résultat
 > [!TIP]
 > - ...
 
