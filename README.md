@@ -41,44 +41,40 @@ Ce home lab me sert à mettre en pratique, de A à Z, le quotidien d'un technici
 
 <a name="sommaire"></a>
 
+<div align="center">
+
 ## Sommaire
 
-### Partie 1 — Préparation et mise en service
-<sub>Onboarding · 3/4 terminées</sub>
+<sub>✅ Terminée · 🚧 En cours · ⏳ À venir</sub>
 
-`01` &nbsp; Création d'un utilisateur et gestion des groupes Entra ID &nbsp;·&nbsp; ✓ Terminée &nbsp; [→](#module-01)
+### Partie 1 — Préparation et mise en service *(Onboarding)*
 
-`02` &nbsp; Enrôlement d'un poste Windows 11 et résolution d'un incident MDM &nbsp;·&nbsp; ✓ Terminée &nbsp; [→](#module-02)
+| N° | Mission | Statut |
+|:---:|---|:---:|
+| `01` | [Création d'un utilisateur et gestion des groupes Entra ID](#module-01) | ✅ |
+| `02` | [Enrôlement d'un poste Windows 11 et résolution d'un incident MDM](#module-02) | ✅ |
+| `03` | [Gestion des permissions utilisateur et des droits administrateur locaux](#module-03) | ✅ |
+| `04` | [Déploiement, attribution et dépannage des applications avec Intune](#module-04) | ⏳ |
 
-`03` &nbsp; Gestion des permissions utilisateur et des droits administrateur locaux &nbsp;·&nbsp; ✓ Terminée &nbsp; [→](#module-03)
+### Partie 2 — Support utilisateur et résolution d'incidents *(Help Desk N1/N2)*
 
-`04` &nbsp; Déploiement, attribution et dépannage des applications avec Intune &nbsp;·&nbsp; À venir &nbsp; [→](#module-04)
+| N° | Mission | Statut |
+|:---:|---|:---:|
+| `05` | [Réinitialisation de mot de passe, déblocage de compte et dépannage MFA](#module-05) | ⏳ |
+| `06` | [Diagnostic et résolution des problèmes réseau (IP, DNS, DHCP)](#module-06) | ⏳ |
+| `07` | [Dépannage d'Outlook et de Microsoft 365](#module-07) | ⏳ |
+| `08` | [Gestion des dossiers partagés et des permissions NTFS](#module-08) | ⏳ |
+| `09` | [Configuration et dépannage d'une imprimante](#module-09) | ⏳ |
+| `10` | [Diagnostic des problèmes de performances Windows](#module-10) | ⏳ |
+| `11` | [Configuration et dépannage d'une connexion VPN](#module-11) | ⏳ |
 
----
+### Partie 3 — Départ d'un employé *(Offboarding)*
 
-### Partie 2 — Support utilisateur et résolution d'incidents
-<sub>Help Desk N1/N2 · 0/7 terminées</sub>
+| N° | Mission | Statut |
+|:---:|---|:---:|
+| `12` | [Désactivation du compte, révocation des accès et retrait du poste](#module-12) | ⏳ |
 
-`05` &nbsp; Réinitialisation de mot de passe, déblocage de compte et dépannage MFA &nbsp;·&nbsp; À venir &nbsp; [→](#module-05)
-
-`06` &nbsp; Diagnostic et résolution des problèmes réseau (IP, DNS, DHCP) &nbsp;·&nbsp; À venir &nbsp; [→](#module-06)
-
-`07` &nbsp; Dépannage d'Outlook et de Microsoft 365 &nbsp;·&nbsp; À venir &nbsp; [→](#module-07)
-
-`08` &nbsp; Gestion des dossiers partagés et des permissions NTFS &nbsp;·&nbsp; À venir &nbsp; [→](#module-08)
-
-`09` &nbsp; Configuration et dépannage d'une imprimante &nbsp;·&nbsp; À venir &nbsp; [→](#module-09)
-
-`10` &nbsp; Diagnostic des problèmes de performances Windows &nbsp;·&nbsp; À venir &nbsp; [→](#module-10)
-
-`11` &nbsp; Configuration et dépannage d'une connexion VPN &nbsp;·&nbsp; À venir &nbsp; [→](#module-11)
-
----
-
-### Partie 3 — Départ d'un employé
-<sub>Offboarding · 0/1 terminées</sub>
-
-`12` &nbsp; Désactivation du compte, révocation des accès et retrait du poste &nbsp;·&nbsp; À venir &nbsp; [→](#module-12)
+</div>
 
 ---
 
