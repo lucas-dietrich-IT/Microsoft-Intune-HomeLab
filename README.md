@@ -4,13 +4,9 @@
 
 <br>
 
-![Windows 11](https://img.shields.io/badge/Windows%2011%20Pro-ARM64-0078D4?style=for-the-badge&labelColor=0B2545)
-![Intune](https://img.shields.io/badge/Microsoft-Intune-4CC2FF?style=for-the-badge&labelColor=0B2545)
-![Entra ID](https://img.shields.io/badge/Microsoft-Entra%20ID-7CF5C4?style=for-the-badge&labelColor=0B2545)
-
-**Progression du lab**
-
-`▰▰▰▱▱▱▱▱▱▱▱▱` **3 / 12 missions** · 25 %
+![Windows 11 Pro](https://img.shields.io/badge/Windows%2011%20Pro-0078D4?style=for-the-badge)
+![Intune](https://img.shields.io/badge/Intune-0B2545?style=for-the-badge)
+![Entra ID](https://img.shields.io/badge/Entra%20ID-2E7D4F?style=for-the-badge)
 
 </div>
 
@@ -40,15 +36,6 @@ Ce home lab me sert à mettre en pratique, de A à Z, le quotidien d'un technici
 | **Système d'exploitation** | Windows 11 Pro ARM64 |
 | **Gestion des appareils** | Microsoft Intune |
 | **Gestion des identités** | Microsoft Entra ID |
-
-### Le cycle de vie d'un employé chez NexaTech
-
-```mermaid
-flowchart LR
-    A(["Arrivée<br/>Onboarding"]) --> B(["Vie du poste<br/>Help Desk N1/N2"]) --> C(["Départ<br/>Offboarding"])
-    classDef phase fill:#0B2545,stroke:#4CC2FF,color:#ffffff,stroke-width:2px;
-    class A,B,C phase;
-```
 
 ---
 
