@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="nexatech-banner.svg" alt="NexaTech — Home Lab Microsoft Intune & Entra ID" width="100%">
+<img src="assets/nexatech-banner.svg" alt="NexaTech — Home Lab Microsoft Intune & Entra ID" width="100%">
 
 <br>
 
@@ -76,11 +76,7 @@ Ce home lab me sert à mettre en pratique, de A à Z, le quotidien d'un technici
 
 <a name="module-01"></a>
 
-## `01` · Création d'un utilisateur et gestion des groupes Entra ID
-
-| Ticket | Catégorie | Priorité | Statut |
-|:---:|:---:|:---:|:---:|
-| `REQ-0001` | Gestion des identités | Normale | ✅ Résolu |
+<img src="assets/ticket-01.svg" alt="Ticket REQ-0001 — Résolu" width="100%">
 
 > [!NOTE]
 > **Contexte** — NexaTech accueille un nouvel employé, **Thomas Martin**, au sein du service commercial.
@@ -117,11 +113,7 @@ https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 
 <a name="module-02"></a>
 
-## `02` · Titre de la mission
-
-| Ticket | Catégorie | Priorité | Statut |
-|:---:|:---:|:---:|:---:|
-| `INC-0002` | Catégorie | Haute | ✅ Résolu |
+<img src="assets/ticket-02.svg" alt="Ticket INC-0002" width="100%">
 
 > [!NOTE]
 > **Contexte** — ...
