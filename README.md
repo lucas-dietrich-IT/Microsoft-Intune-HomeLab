@@ -7,7 +7,6 @@
 ![Windows 11](https://img.shields.io/badge/Windows%2011%20Pro-ARM64-0078D4?style=for-the-badge&labelColor=0B2545)
 ![Intune](https://img.shields.io/badge/Microsoft-Intune-4CC2FF?style=for-the-badge&labelColor=0B2545)
 ![Entra ID](https://img.shields.io/badge/Microsoft-Entra%20ID-7CF5C4?style=for-the-badge&labelColor=0B2545)
-![Parallels](https://img.shields.io/badge/Parallels-Desktop-E63946?style=for-the-badge&labelColor=0B2545)
 
 **Progression du lab**
 
