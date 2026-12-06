@@ -1,4 +1,4 @@
-# Bienvenue dans mon home lab Microsoft Intune
+# Bienvenue dans mon home lab Microsoft Intune 🌱
 
 *Dans le cadre de ma reconversion vers l’informatique et la cybersécurité, j’ai créé NexaTech, une entreprise fictive me permettant de reproduire un environnement informatique professionnel.*
 
@@ -70,8 +70,6 @@ correspondant à son service.
 - Ajouter l'utilisateur au groupe de son service.
 
 ### Démonstration vidéo
-
-[![Voir la démonstration]
 
 https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 
