@@ -54,7 +54,7 @@ Ce home lab me sert à mettre en pratique, de A à Z, le quotidien d'un technici
 | `01` | [Création d'un utilisateur et gestion des groupes Entra ID](#module-01) | ✅ |
 | `02` | [Enrôlement d'un poste Windows 11 et résolution d'un incident MDM](#module-02) | ✅ |
 | `03` | [Gestion des permissions utilisateur et des droits administrateur locaux](#module-03) | ✅ |
-| `04` | [Déploiement, attribution et dépannage des applications avec Intune](#module-04) | ⏳ |
+| `04` | [Déploiement, attribution et dépannage des applications avec Intune](#module-04) | 🚧 |
 
 ### Partie 2 — Support utilisateur et résolution d'incidents *(Help Desk N1/N2)*
 
