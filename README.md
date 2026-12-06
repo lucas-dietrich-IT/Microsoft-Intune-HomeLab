@@ -43,3 +43,43 @@ Mon environnement
 | **N°** | **Mission** | **Statut** |
 |:---:|---|:---:|
 | 12 | [Désactivation du compte utilisateur, révocation des accès et retrait du poste](#module-12) | 🔴 |
+
+---
+
+---
+
+<a name="module-01"></a>
+
+## 01 — Création d'un utilisateur et gestion des groupes Entra ID
+
+### Contexte
+
+NexaTech accueille un nouvel employé, Thomas Martin,
+au sein du service commercial.
+
+En tant que technicien Help Desk, je suis chargé de créer
+son compte professionnel et de l'intégrer au groupe
+correspondant à son service.
+
+### Objectifs
+
+- Créer un compte utilisateur dans Microsoft Entra ID.
+- Générer un mot de passe temporaire.
+- Renseigner les informations professionnelles de l'employé.
+- Créer un groupe de sécurité.
+- Ajouter l'utilisateur au groupe de son service.
+
+### Démonstration vidéo
+
+[![Voir la démonstration]
+
+https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
+
+### Résultat
+
+- Compte utilisateur créé avec succès.
+- Mot de passe temporaire généré.
+- Groupe de sécurité SG-Commercial créé.
+- Thomas Martin ajouté au groupe de son service.
+
+[↑ Retour au sommaire](#sommaire)
