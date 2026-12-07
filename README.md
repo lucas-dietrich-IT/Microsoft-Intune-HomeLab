@@ -8,10 +8,10 @@
 ![Intune](https://img.shields.io/badge/Intune-0B2545?style=for-the-badge)
 ![Entra ID](https://img.shields.io/badge/Entra%20ID-2E7D4F?style=for-the-badge)
 
-</div>
+
 
 ---
-<div align="center">
+
 ## 🌱 Bienvenue dans mon home lab Microsoft Intune
 </div>
 > *Dans le cadre de ma reconversion vers l'informatique et la cybersécurité, j'ai créé **NexaTech**, une entreprise fictive qui me permet de reproduire un environnement informatique professionnel.*
