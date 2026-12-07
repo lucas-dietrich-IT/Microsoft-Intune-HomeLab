@@ -101,16 +101,6 @@ En tant que technicien Help Desk, je suis chargé de créer son compte professio
 
 https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 
-### Résultat
-
-| Contrôle | Vérification | Statut |
-|---|---|:---:|
-| Compte utilisateur | Thomas Martin apparaît dans Entra ID | ✅ Validé |
-| Mot de passe temporaire | Changement imposé à la première connexion | ✅ Validé |
-| Informations professionnelles | Service renseigné : Commercial | ✅ Validé |
-| Groupe de sécurité | `SG-Commercial` créé | ✅ Validé |
-| Appartenance au groupe | Thomas Martin est membre de `SG-Commercial` | ✅ Validé |
-
 **Bilan :** le compte de Thomas Martin est opérationnel et prêt pour l'enrôlement de son poste ([mission 02](#module-02)).
 
 **Compétences mobilisées :** `Entra ID` `Gestion des identités` `Groupes de sécurité` `Onboarding`
@@ -119,41 +109,9 @@ https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 
 ---
 
-<!--
-  ====== MODÈLE POUR LES MISSIONS SUIVANTES (copier-coller) ======
-
-<a name="module-02"></a>
-
-<img src="assets/ticket-02.svg" alt="Ticket INC-0002" width="100%">
-
-### Contexte
-
-...
-
-### Objectifs
-- [x] ...
-
-### Démonstration vidéo
-(lien vidéo seul sur sa ligne)
-
-### 🔍 Diagnostic
-(pour les incidents : symptôme → cause → solution)
-
-### Résultat
-
-| Contrôle | Vérification | Statut |
-|---|---|:---:|
-| ... | ... | ✅ Validé |
-
-**Bilan :** ...
-
-**Compétences mobilisées :** `...`
-
-<div align="right"><a href="#sommaire">↑ Retour au sommaire</a></div>
--->
 
 <div align="center">
 
-<sub>🏢 NexaTech est une entreprise fictive créée pour ce lab · Construit pas à pas, une mission à la fois.</sub>
+<sub>🏢 NexaTech est une entreprise fictive créée pour ce lab · </sub>
 
 </div>
