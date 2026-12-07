@@ -11,9 +11,9 @@
 </div>
 
 ---
-
+<div align="center">
 ## 🌱 Bienvenue dans mon home lab Microsoft Intune
-
+</div>
 > *Dans le cadre de ma reconversion vers l'informatique et la cybersécurité, j'ai créé **NexaTech**, une entreprise fictive qui me permet de reproduire un environnement informatique professionnel.*
 
 Ce home lab me sert à mettre en pratique, de A à Z, le quotidien d'un technicien :
