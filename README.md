@@ -56,14 +56,14 @@ Ce home lab me sert à mettre en pratique, de A à Z, le quotidien d'un technici
 | `01` | [Création d'un utilisateur et gestion des groupes Entra ID](#module-01) | ✅ |
 | `02` | [Enrôlement d'un poste Windows 11 et résolution d'un incident MDM](#module-02) | ✅ |
 | `03` | [Gestion des permissions utilisateur et des droits administrateur locaux](#module-03) | ✅ |
-| `04` | [Déploiement, attribution et dépannage des applications avec Intune](#module-04) | 🚧 |
+| `04` | [Déploiement, attribution et dépannage des applications avec Intune](#module-04) | ✅ |
 
 ### Partie 2 — Support utilisateur et résolution d'incidents *(Help Desk N1/N2)*
 
 | N° | Mission | Statut |
 |:---:|---|:---:|
-| `05` | [Réinitialisation de mot de passe, déblocage de compte et dépannage MFA](#module-05) | ⏳ |
-| `06` | [Diagnostic et résolution des problèmes réseau (IP, DNS, DHCP)](#module-06) | ⏳ |
+| `05` | [Réinitialisation de mot de passe, déblocage de compte et dépannage MFA](#module-05) | ✅ |
+| `06` | [Diagnostic et résolution des problèmes réseau (IP, DNS, DHCP)](#module-06) | 🚧 |
 | `07` | [Dépannage d'Outlook et de Microsoft 365](#module-07) | ⏳ |
 | `08` | [Gestion des dossiers partagés et des permissions NTFS](#module-08) | ⏳ |
 | `09` | [Configuration et dépannage d'une imprimante](#module-09) | ⏳ |
