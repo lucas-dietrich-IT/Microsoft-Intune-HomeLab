@@ -129,10 +129,11 @@ Pendant l'enrôlement, un incident bloque la procédure : je dois l'identifier e
 LIEN-DE-LA-VIDEO
  
 ### Incident rencontré
- 
+
 | Étape | Détail |
 |---|---|
-| **Symptôme** | Impossible de mettre à jour l'autorité MDM dans Intune : l'enrôlement du poste reste bloqué |
+| **Symptôme** | L'enrôlement du poste dans Intune échoue |
+| **Diagnostic** | Analyse des journaux : le code d'erreur de l'enrôlement montre que l'autorité MDM ne peut pas être mise à jour dans Intune |
 | **Action** | Ouverture d'un ticket auprès du support Microsoft |
 | **Résolution** | Le support m'a transmis un lien qui m'a permis de modifier l'autorité MDM |
 | **Vérification** | Enrôlement relancé avec succès : le poste est bien géré par Intune |
