@@ -108,7 +108,42 @@ https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 <div align="right"><a href="#sommaire">↑ Retour au sommaire</a></div>
 
 ---
-
+<a name="module-02"></a>
+ 
+<img src="assets/ticket-02.svg" alt="Ticket INC-0002 — Résolu" width="100%">
+ 
+### Contexte
+ 
+Le compte de **Thomas Martin** est prêt ([mission 01](#module-01)). Il faut maintenant enrôler son poste Windows 11 dans Microsoft Intune pour qu'il soit géré par NexaTech.
+Pendant l'enrôlement, un incident bloque la procédure : je dois l'identifier et le résoudre.
+ 
+### Objectifs
+ 
+- [x] Enrôler le poste Windows 11 dans Microsoft Intune
+- [x] Identifier l'incident qui bloque l'enrôlement
+- [x] Escalader au support Microsoft quand le problème dépasse mon périmètre
+- [x] Appliquer la correction et finaliser l'enrôlement
+ 
+### Démonstration vidéo
+ 
+LIEN-DE-LA-VIDEO
+ 
+### Incident rencontré
+ 
+| Étape | Détail |
+|---|---|
+| **Symptôme** | Impossible de mettre à jour l'autorité MDM dans Intune : l'enrôlement du poste reste bloqué |
+| **Action** | Ouverture d'un ticket auprès du support Microsoft |
+| **Résolution** | Le support m'a transmis un lien qui m'a permis de modifier l'autorité MDM |
+| **Vérification** | Enrôlement relancé avec succès : le poste est bien géré par Intune |
+ 
+**Bilan :** le poste de Thomas Martin est enrôlé et géré par Intune. Il est prêt pour la gestion des droits administrateur locaux ([mission 03](#module-03)).
+ 
+**Compétences mobilisées :** `Intune` `Enrôlement MDM` `Diagnostic d'incident` `Escalade support` `Onboarding`
+ 
+<div align="right"><a href="#sommaire">↑ Retour au sommaire</a></div>
+ 
+---
 
 <div align="center">
 
