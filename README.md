@@ -126,7 +126,11 @@ Pendant l'enrôlement, un incident bloque la procédure : je dois l'identifier e
  
 ### Démonstration vidéo
  
-LIEN-DE-LA-VIDEO
+
+
+https://github.com/user-attachments/assets/fedf1110-84db-44f9-9fc5-3a271753f14c
+
+
  
 ### Incident rencontré
 
