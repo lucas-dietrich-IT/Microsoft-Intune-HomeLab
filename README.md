@@ -112,6 +112,6 @@ https://github.com/user-attachments/assets/5f4fe1a0-2645-4ae0-a39a-464e142917e9
 
 <div align="center">
 
-<sub>🏢 NexaTech est une entreprise fictive créée pour ce lab · </sub>
+<sub> En construction 🏗️ </sub>
 
 </div>
